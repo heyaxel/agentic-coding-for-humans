@@ -62,12 +62,12 @@ o simplemente **"explicame esto en términos simples"**.
 
 | Método | Requiere | Cómo |
 |---|---|---|
-| **Claude Code (CLI)** | Cualquier plan | `/plugin marketplace add axel-legal/agentic-coding-for-humans` y luego `/plugin install agentic-coding-for-humans` |
+| **Claude Code (CLI)** | Cualquier plan | `/plugin marketplace add heyaxel/agentic-coding-for-humans` y luego `/plugin install agentic-coding-for-humans` |
 | **Claude Desktop → Skills** | Cuenta Free | Panel izquierdo → **Customize** → **Skills**. (El botón `+` de *plugins* de marketplace, con GitHub App conectada, requiere plan Pro/Team — esto no lo necesita) |
 | **Manual, cualquier agente** | Ninguno | Cloná el repo y copiálo a `~/.claude/skills/agentic-coding-for-humans/` (o el equivalente en Codex, OpenCode, etc. — todos leen el mismo formato `SKILL.md`) |
 
 ```bash
-/plugin marketplace add axel-legal/agentic-coding-for-humans
+/plugin marketplace add heyaxel/agentic-coding-for-humans
 /plugin install agentic-coding-for-humans
 ```
 
@@ -82,9 +82,9 @@ mano. Lo hace un admin de la organización, una sola vez, desde Claude Desktop:
 
 1. Instalar la [Claude GitHub App](https://github.com/apps/claude/installations)
    en el repo → seleccionar la organización → autorizar el repo
-   `axel-legal/agentic-coding-for-humans`.
+   `heyaxel/agentic-coding-for-humans`.
 2. Claude Desktop → **Organization settings** → pestaña **Plugins** → **Add
-   plugins** → GitHub → ingresar `axel-legal/agentic-coding-for-humans`.
+   plugins** → GitHub → ingresar `heyaxel/agentic-coding-for-humans`.
 3. Elegir visibilidad: **"Installed by default"** (aparece solo para todo el
    equipo — recomendado para colaboradores no técnicos) o **"Available for
    install"** (cada quien lo instala si quiere — desde Claude Desktop →
